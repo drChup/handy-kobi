@@ -1,0 +1,22 @@
+body {
+  margin: 0; width: 320px; padding: 18px 20px 20px; position: relative; box-sizing: border-box;
+  background: #18142c; color: #fff; text-align: center;
+  font: 500 14px/1.5 system-ui, "Segoe UI", "Malgun Gothic", sans-serif;
+}
+body.win { width: auto; min-height: 100vh; display: grid; align-content: center; }
+.title { font-weight: 650; font-size: 15px; overflow-wrap: anywhere; }
+.sub { margin-top: 6px; font-size: 13px; opacity: .85; }
+.sub:empty, .hint:empty { display: none; }
+.btns { margin-top: 14px; display: grid; gap: 8px; }
+.btns[hidden] { display: none; }
+button { font: 600 13.5px/1.3 inherit; font-family: inherit; padding: 10px 12px; border-radius: 10px; cursor: pointer; border: 1px solid transparent; }
+button.yes { color: #fff; background: linear-gradient(135deg, #6d4aff, #9b4dff); }
+button.no { color: #fff; background: transparent; border-color: rgba(255,255,255,.28); }
+button:hover { filter: brightness(1.12); }
+button:focus-visible { outline: 2px solid #b8a6ff; outline-offset: 2px; }
+.hint { margin-top: 10px; font-size: 11.5px; opacity: .6; }
+.bar { position: absolute; left: 14px; right: 14px; bottom: 8px; height: 3px; border-radius: 3px;
+  background: rgba(255, 255, 255, .12); overflow: hidden; }
+.bar[hidden] { display: none; }
+.bar i { display: block; height: 100%; background: #9b84ff; transform-origin: left; animation: shrink 1.8s linear forwards; }
+@keyframes shrink { to { transform: scaleX(0); } }

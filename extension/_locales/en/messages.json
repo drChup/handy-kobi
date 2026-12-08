@@ -1,0 +1,551 @@
+{
+  "extName": {
+    "message": "Handy Kobi"
+  },
+  "extDesc": {
+    "message": "Sorts tabs by site, adds last-tab and confirm-to-close shortcuts, gives popup windows their real titles, and tidies piled-up popups."
+  },
+  "actionTitle": {
+    "message": "Handy Kobi"
+  },
+  "cmdSort": {
+    "message": "Sort tabs by domain / site"
+  },
+  "cmdPrev": {
+    "message": "Switch to the previously used tab"
+  },
+  "cmdClose": {
+    "message": "Close current tab (press twice)"
+  },
+  "closeConfirmTitle": {
+    "message": "Press $1 again to close this tab",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "closeConfirmSub": {
+    "message": "This message disappears in 3 seconds"
+  },
+  "sortedToast": {
+    "message": "Sorted $1 tabs by site",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popSubtitle": {
+    "message": "Line up tabs by site, without tab groups"
+  },
+  "popSortBtn": {
+    "message": "Sort tabs"
+  },
+  "popSorting": {
+    "message": "Sorting…"
+  },
+  "popSorted": {
+    "message": "Done — $1 tabs sorted",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popShortcuts": {
+    "message": "Shortcuts"
+  },
+  "popKeySort": {
+    "message": "Sort tabs by domain / site"
+  },
+  "popKeyPrev": {
+    "message": "Jump back to the last tab you were on (press again to toggle)"
+  },
+  "popKeyClose": {
+    "message": "Close tab — press once to see a prompt, again to close"
+  },
+  "popNotSet": {
+    "message": "Not set"
+  },
+  "popHowTitle": {
+    "message": "How sorting works"
+  },
+  "popHow1": {
+    "message": "Compares the site name first, ignoring the ending — .com and .co.kr are the same level, so apple.com comes before example.co.kr."
+  },
+  "popHow2": {
+    "message": "Same site? Then the next level up is compared: mail.example.co.kr comes before news.example.co.kr."
+  },
+  "popHow3": {
+    "message": "Pinned tabs stay put. Non-web pages (chrome://, files) go to the end."
+  },
+  "popEditKeys": {
+    "message": "Change shortcuts"
+  },
+  "popAltGNote": {
+    "message": "To use other keys, click 'Change shortcuts' above. Avoid Alt+G — Chrome uses it for Gemini."
+  },
+  "cmdCascade": {
+    "message": "Cascade popup windows"
+  },
+  "popPopups": {
+    "message": "Popup windows"
+  },
+  "popSingleUS": {
+    "message": "Keep only one popup for matching pages (set in Rules)"
+  },
+  "popAutoCascade": {
+    "message": "Cascade matching popups automatically (set in Rules)"
+  },
+  "popCascadeBtn": {
+    "message": "Cascade"
+  },
+  "popCloseAllBtn": {
+    "message": "Close all popups"
+  },
+  "popDoneN": {
+    "message": "Done — $1 windows",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popKeyCascade": {
+    "message": "Cascade popup windows"
+  },
+  "cmdCloseDocs": {
+    "message": "Close popup windows"
+  },
+  "popKeyCloseDocs": {
+    "message": "Close popup windows"
+  },
+  "popRulesLink": {
+    "message": "Popup rules…"
+  },
+  "optTitle": {
+    "message": "Handy Kobi settings"
+  },
+  "optSubtitle": {
+    "message": "Load a settings file to turn on popup titles and popup tidying."
+  },
+  "optSingleTitle": {
+    "message": "Keep only one"
+  },
+  "optSingleToggle": {
+    "message": "When a matching popup opens, close the older ones"
+  },
+  "optSingleHelp": {
+    "message": "Good for search or lookup popups that pile up. The new popup takes the old one's position."
+  },
+  "optCascadeTitle": {
+    "message": "Cascade"
+  },
+  "optCascadeToggle": {
+    "message": "Place matching popups in a cascade as they open"
+  },
+  "optCascadeHelp": {
+    "message": "Good for document popups. The Cascade / Close popup buttons and shortcuts also act on these (on all popups if this list is empty)."
+  },
+  "optSyntaxTitle": {
+    "message": "How to write a rule"
+  },
+  "optSyntax1": {
+    "message": "One rule per line. A popup matches if its address contains the rule."
+  },
+  "optSyntax2": {
+    "message": "* stands for anything. Example: *example.com*/search* "
+  },
+  "optSyntax3": {
+    "message": "Letter case doesn't matter, and encoded addresses (%2F…) are decoded before matching."
+  },
+  "optSyntax4": {
+    "message": "Lines starting with # are ignored."
+  },
+  "optSyntaxHint": {
+    "message": "Tip: open the popup, copy its address, and keep only the part that identifies that kind of page."
+  },
+  "optSave": {
+    "message": "Save"
+  },
+  "optSaved": {
+    "message": "Saved"
+  },
+  "extShort": {
+    "message": "Handy Kobi"
+  },
+  "popCurrentTab": {
+    "message": "Current tab:"
+  },
+  "popNotWeb": {
+    "message": "not a web page"
+  },
+  "popClosedN": {
+    "message": "Closed $1 tabs",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popSettings": {
+    "message": "Settings"
+  },
+  "popImport": {
+    "message": "Load settings file"
+  },
+  "popOpenOptions": {
+    "message": "Open settings"
+  },
+  "popProfileOn": {
+    "message": "$1 settings on",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popProfileOff": {
+    "message": "No settings file"
+  },
+  "popProfileUnnamed": {
+    "message": "Custom"
+  },
+  "optFileTitle": {
+    "message": "Settings file"
+  },
+  "optFileHelp": {
+    "message": "Load a Kobi settings file (.json) you were given, or export your current settings to a file."
+  },
+  "optImport": {
+    "message": "Load settings file"
+  },
+  "optExport": {
+    "message": "Export"
+  },
+  "optLoaded": {
+    "message": "Current settings: $1",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "optNothingLoaded": {
+    "message": "No settings file loaded yet."
+  },
+  "optImported": {
+    "message": "Loaded settings: $1.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "optImportNotKobi": {
+    "message": "This isn't a Kobi settings file. Check that you picked the right file."
+  },
+  "optImportBad": {
+    "message": "Couldn't read the file. It may have been damaged while downloading; please download it again."
+  },
+  "optPermHelp": {
+    "message": "To change window titles, allow Kobi to run on these sites once."
+  },
+  "optPermBtn": {
+    "message": "Allow on these sites"
+  },
+  "optPermOk": {
+    "message": "Allowed. Popups you open from now on get their real titles."
+  },
+  "optPermNo": {
+    "message": "Not allowed. Window titles stay as they are."
+  },
+  "optAdvanced": {
+    "message": "Edit manually (advanced)"
+  },
+  "optTitlesTitle": {
+    "message": "Window title rules"
+  },
+  "optTitlesCount": {
+    "message": "$1 window title rules loaded (change them with a settings file)",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popKeysMissing": {
+    "message": "$1 keys unset",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popKeysHint": {
+    "message": "Suggested: sort Alt+A · last tab Alt+Q · close tab Alt+W · cascade Alt+S"
+  },
+  "popToggleSingle": {
+    "message": "Keep only one popup of the same kind"
+  },
+  "popToggleCascade": {
+    "message": "Cascade new popups automatically"
+  },
+  "popToggleTitle": {
+    "message": "Replace popup window titles"
+  },
+  "popFavTitle": {
+    "message": "Favorites"
+  },
+  "popFavEmpty": {
+    "message": "Click the ☆ next to a mail or document title to save it here."
+  },
+  "favAdd": {
+    "message": "Add to favorites"
+  },
+  "favRemove": {
+    "message": "Remove from favorites"
+  },
+  "popToggleFav": {
+    "message": "Show the favorites star on document and mail windows"
+  },
+  "popSelectAll": {
+    "message": "All"
+  },
+  "popDelete": {
+    "message": "Delete"
+  },
+  "popDeleteN": {
+    "message": "Delete ($1)",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popDeletedN": {
+    "message": "Removed $1 favorites",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popRecentTitle": {
+    "message": "Recently opened"
+  },
+  "popRecentEmpty": {
+    "message": "Mail, posts and documents you open on sites from your settings file show up here (last 100)."
+  },
+  "popAnchorStartup": {
+    "message": "Keep startup tabs"
+  },
+  "popAnchorPre": {
+    "message": "First"
+  },
+  "popAnchorPost": {
+    "message": "tabs"
+  },
+  "popAnchorTip": {
+    "message": "Kept first (skipped by sort and close-all):\n$1",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popAnchorNone": {
+    "message": "No tabs are kept first. Change the number to keep the first tabs of this window."
+  },
+  "popAnchorThis": {
+    "message": "📌 Keep first"
+  },
+  "popAnchorRelease": {
+    "message": "Stop keeping this tab first"
+  },
+  "popAnchoredThis": {
+    "message": "This tab is now kept first."
+  },
+  "popReleasedThis": {
+    "message": "This tab is no longer kept first."
+  },
+  "popAnchoredN": {
+    "message": "Keeping the first $1 tabs of this window.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popToggleMark": {
+    "message": "Show 📌 in the title of tabs kept first"
+  },
+  "popMarkNeed": {
+    "message": "Allow sites to show the 📌 ($1 site(s))",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "popMarkAllow": {
+    "message": "Allow"
+  },
+  "menuAnchorOn": {
+    "message": "📌 Keep this tab first"
+  },
+  "menuAnchorOff": {
+    "message": "Stop keeping this tab first"
+  },
+  "popAutoSort": {
+    "message": "Sort tabs automatically (as tabs open)"
+  },
+  "popToggleDupAsk": {
+    "message": "Ask when a 3rd tab of a site opens"
+  },
+  "popMultiOn": {
+    "message": "$1 may have many tabs.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "popMultiOff": {
+    "message": "Remove"
+  },
+  "popMultiRemoved": {
+    "message": "$1 removed from sites allowed many tabs.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "dupMovedToast": {
+    "message": "Opened in the tab already open"
+  },
+  "dupAskTitle": {
+    "message": "$2 tabs of $1 are already open",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      }
+    }
+  },
+  "dupAskSub": {
+    "message": "Add this site to the list of sites allowed many tabs?"
+  },
+  "dupAskYes": {
+    "message": "Yes, add it (don't ask again)"
+  },
+  "dupAskNo": {
+    "message": "No, open it in the open tab"
+  },
+  "dupAskHint": {
+    "message": "You can change this on the settings page at any time."
+  },
+  "optTabsTitle": {
+    "message": "Tabs"
+  },
+  "optAutoSort": {
+    "message": "Sort tabs automatically: sort as soon as a tab opens or changes address."
+  },
+  "optDupAsk": {
+    "message": "Ask when a 3rd tab of the same site opens (not for the sites allowed many tabs below)"
+  },
+  "optMultiTabTitle": {
+    "message": "Sites allowed many tabs"
+  },
+  "optMultiTabHelp": {
+    "message": "No question for these sites, however many tabs you open."
+  },
+  "optListEmpty": {
+    "message": "None yet."
+  },
+  "optAdd": {
+    "message": "Add"
+  },
+  "optRemove": {
+    "message": "Remove"
+  },
+  "popKeepOnly": {
+    "message": "🧹 Keep only this tab"
+  },
+  "popKeepOnlyTip": {
+    "message": "Keeps this tab and closes the other $2 tabs of $1. Sub-sites and keep-first tabs stay.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      }
+    }
+  },
+  "popKeepOnlyNone": {
+    "message": "This is the only $1 tab.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "popPopupsDocs": {
+    "message": "$1 document popups",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "popPopupsAny": {
+    "message": "$1 popup windows",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "popToggles": {
+    "message": "On and off"
+  },
+  "popTogglesOn": {
+    "message": "$2 of $1 on",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      }
+    }
+  },
+  "popTogTabs": {
+    "message": "Tabs"
+  },
+  "popTogPopups": {
+    "message": "Popup windows"
+  },
+  "popMultiSites": {
+    "message": "Sites allowed many tabs ›"
+  },
+  "popShortcutsLink": {
+    "message": "Shortcuts"
+  },
+  "menuKeepOnly": {
+    "message": "Keep only this tab · $1",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuKeepOnlyGeneric": {
+    "message": "Keep only this tab"
+  }
+}

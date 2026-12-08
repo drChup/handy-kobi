@@ -1,0 +1,90 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kobi</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body class="options">
+  <header>
+    <img src="icons/icon48.png" width="40" height="40" alt="">
+    <div>
+      <h1 data-i18n="optTitle"></h1>
+      <p class="muted" data-i18n="optSubtitle"></p>
+    </div>
+  </header>
+
+  <section id="fileSection">
+    <h2 data-i18n="optFileTitle"></h2>
+    <p class="muted" data-i18n="optFileHelp"></p>
+    <div class="file-row">
+      <label class="primary filebtn" for="fileInput"><span data-i18n="optImport"></span></label>
+      <input type="file" id="fileInput" accept=".json,application/json" hidden>
+      <button id="exportBtn" class="secondary" data-i18n="optExport"></button>
+    </div>
+    <p id="loaded" class="loaded"></p>
+    <div id="permBox" class="perm" hidden>
+      <p data-i18n="optPermHelp"></p>
+      <p class="sites" id="permSites"></p>
+      <button id="permBtn" class="primary" data-i18n="optPermBtn"></button>
+    </div>
+    <p id="fileMsg" class="saved" aria-live="polite"></p>
+  </section>
+
+  <section id="tabSection">
+    <h2 data-i18n="optTabsTitle"></h2>
+    <label class="toggle"><input type="checkbox" id="autoSort"><span data-i18n="optAutoSort"></span></label>
+    <label class="toggle"><input type="checkbox" id="dupAsk"><span data-i18n="optDupAsk"></span></label>
+
+    <div class="sitelist" data-list="multiTabSites">
+      <h3 data-i18n="optMultiTabTitle"></h3>
+      <p class="muted" data-i18n="optMultiTabHelp"></p>
+      <ul class="sites-ul"></ul>
+      <p class="muted small empty" data-i18n="optListEmpty"></p>
+      <form class="addrow"><input type="text" spellcheck="false" placeholder="example.com"><button class="secondary" data-i18n="optAdd"></button></form>
+    </div>
+  </section>
+
+  <details class="advanced">
+    <summary data-i18n="optAdvanced"></summary>
+
+    <section>
+      <h2 data-i18n="optSingleTitle"></h2>
+      <label class="toggle"><input type="checkbox" id="singleEnabled"><span data-i18n="optSingleToggle"></span></label>
+      <p class="muted" data-i18n="optSingleHelp"></p>
+      <textarea id="singleRules" rows="3" spellcheck="false" placeholder="*example.com*/search*"></textarea>
+    </section>
+
+    <section>
+      <h2 data-i18n="optCascadeTitle"></h2>
+      <label class="toggle"><input type="checkbox" id="autoCascade"><span data-i18n="optCascadeToggle"></span></label>
+      <p class="muted" data-i18n="optCascadeHelp"></p>
+      <textarea id="cascadeRules" rows="3" spellcheck="false" placeholder="*example.com*/docs/*"></textarea>
+    </section>
+
+    <section>
+      <h2 data-i18n="optTitlesTitle"></h2>
+      <p class="muted" id="titleCount"></p>
+    </section>
+
+    <section>
+      <h2 data-i18n="optSyntaxTitle"></h2>
+      <ul class="syntax">
+        <li data-i18n="optSyntax1"></li>
+        <li data-i18n="optSyntax2"></li>
+        <li data-i18n="optSyntax3"></li>
+        <li data-i18n="optSyntax4"></li>
+      </ul>
+    </section>
+
+    <div class="actions">
+      <button id="save" class="primary"><span data-i18n="optSave"></span></button>
+      <span id="saved" class="saved" aria-live="polite"></span>
+    </div>
+  </details>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>

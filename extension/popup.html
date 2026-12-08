@@ -1,0 +1,137 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Kobi</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" width="40" height="40" alt="">
+    <div>
+      <h1 data-i18n="extShort"></h1>
+      <p id="profile" class="chip"></p>
+    </div>
+    <button id="keysPill" class="keyspill" hidden><span aria-hidden="true">⌨</span> <span id="keysMissing"></span> ›</button>
+  </header>
+
+  <!-- sort + keep-first -->
+  <div class="sortrow">
+    <button id="sort" class="primary">
+      <span id="sortLabel" data-i18n="popSortBtn"></span>
+      <kbd id="sortKbd"></kbd>
+    </button>
+    <div class="anchorbox" id="anchorBox">
+      <label class="switch tiny"><input type="checkbox" data-setting="startupAnchor"><span data-i18n="popAnchorStartup"></span></label>
+      <label class="front"><span data-i18n="popAnchorPre"></span><input type="number" id="anchorN" min="0" max="99" value="0" inputmode="numeric"><span data-i18n="popAnchorPost"></span></label>
+    </div>
+  </div>
+  <div id="markBanner" class="banner slim" hidden>
+    <p id="markNeed"></p>
+    <button id="markAllow" class="act" data-i18n="popMarkAllow"></button>
+  </div>
+
+  <!-- current tab -->
+  <div class="group">
+    <p class="label"><span data-i18n="popCurrentTab"></span> <b id="curSite"></b></p>
+    <div class="grid2">
+      <button class="act" id="anchorThis"></button>
+      <button class="act" id="keepOnly"><span data-i18n="popKeepOnly"></span> <span class="n" id="keepN"></span></button>
+    </div>
+    <p class="muted small" id="multiNote" hidden><span id="multiText"></span> <a href="#" id="multiOff" data-i18n="popMultiOff"></a></p>
+  </div>
+
+  <!-- popup windows: only while there are some -->
+  <div class="group" id="popupGroup" hidden>
+    <p class="label" id="popupLabel"></p>
+    <div class="grid2">
+      <button class="act" data-action="cascade" data-i18n="popCascadeBtn"></button>
+      <button class="act" data-action="closePopups" data-i18n="popCloseAllBtn"></button>
+    </div>
+  </div>
+
+  <div id="status" class="status" aria-live="polite"></div>
+
+  <section class="fold" data-fold="fav">
+    <div class="fold-head">
+      <button class="fold-toggle" aria-expanded="true" aria-controls="favBody">
+        <span class="chev" aria-hidden="true">▾</span> ★ <span data-i18n="popFavTitle"></span> <span class="count" id="favCount"></span>
+      </button>
+      <label class="selall" title=""><input type="checkbox" id="favAll"><span data-i18n="popSelectAll"></span></label>
+      <button id="favDelete" class="mini" disabled data-i18n="popDelete"></button>
+    </div>
+    <div id="favBody" class="fold-body">
+      <ul id="favList" class="items items-3"></ul>
+      <p id="favEmpty" class="muted small" data-i18n="popFavEmpty" hidden></p>
+    </div>
+  </section>
+
+  <section class="fold" data-fold="recent">
+    <div class="fold-head">
+      <button class="fold-toggle" aria-expanded="true" aria-controls="recentBody">
+        <span class="chev" aria-hidden="true">▾</span> <span data-i18n="popRecentTitle"></span> <span class="count" id="recentCount"></span>
+      </button>
+    </div>
+    <div id="recentBody" class="fold-body">
+      <ul id="recentList" class="items items-6"></ul>
+      <p id="recentEmpty" class="muted small" data-i18n="popRecentEmpty" hidden></p>
+    </div>
+  </section>
+
+  <!-- on/off switches, folded by default -->
+  <section class="fold toggles" data-fold="toggles" data-closed>
+    <div class="fold-head">
+      <button class="fold-toggle" aria-expanded="false" aria-controls="togBody">
+        <span class="chev" aria-hidden="true">▾</span> <span data-i18n="popToggles"></span> <span class="count" id="togCount"></span>
+      </button>
+    </div>
+    <div id="togBody" class="fold-body">
+      <p class="sublabel" data-i18n="popTogTabs"></p>
+      <label class="switch"><input type="checkbox" data-setting="autoSort"><span data-i18n="popAutoSort"></span></label>
+      <label class="switch"><input type="checkbox" data-setting="anchorMark"><span data-i18n="popToggleMark"></span></label>
+      <label class="switch"><input type="checkbox" data-setting="dupAsk"><span data-i18n="popToggleDupAsk"></span></label>
+      <p class="sublabel" data-i18n="popTogPopups"></p>
+      <label class="switch"><input type="checkbox" data-setting="singleEnabled"><span data-i18n="popToggleSingle"></span></label>
+      <label class="switch"><input type="checkbox" data-setting="autoCascade"><span data-i18n="popToggleCascade"></span></label>
+      <label class="switch"><input type="checkbox" data-setting="titleEnabled"><span data-i18n="popToggleTitle"></span></label>
+      <label class="switch"><input type="checkbox" data-setting="favEnabled"><span data-i18n="popToggleFav"></span></label>
+      <a href="#" class="sitelink" id="tabRulesLink" data-i18n="popMultiSites"></a>
+    </div>
+  </section>
+
+  <!-- links at the bottom -->
+  <nav class="links">
+    <a href="#" id="importBtn" data-i18n="popImport"></a><span aria-hidden="true">·</span>
+    <a href="#" id="openOptions" data-i18n="popOpenOptions"></a><span aria-hidden="true">·</span>
+    <a href="#" id="keysLink" data-i18n="popShortcutsLink" aria-controls="guide" aria-expanded="false"></a>
+  </nav>
+
+  <div class="guide" id="guide" hidden>
+    <p class="guide-title" data-i18n="popShortcuts"></p>
+    <ul class="keys">
+      <li><kbd data-cmd="sort-tabs"></kbd><span data-i18n="popKeySort"></span></li>
+      <li><kbd data-cmd="prev-tab"></kbd><span data-i18n="popKeyPrev"></span></li>
+      <li><kbd data-cmd="close-tab"></kbd><span data-i18n="popKeyClose"></span></li>
+      <li><kbd data-cmd="cascade-popups"></kbd><span data-i18n="popKeyCascade"></span></li>
+      <li><kbd data-cmd="close-doc-popups"></kbd><span data-i18n="popKeyCloseDocs"></span></li>
+    </ul>
+    <a href="#" id="editKeys" data-i18n="popEditKeys"></a>
+    <p class="muted small" data-i18n="popAltGNote"></p>
+    <p class="guide-title" data-i18n="popHowTitle"></p>
+    <div class="example">
+      <div class="row"><span class="dom"><b>apple</b>.com</span></div>
+      <div class="row"><span class="dom"><b>example</b>.co.kr</span></div>
+      <div class="row sub"><span class="dom"><b>mail</b>.example.co.kr</span></div>
+      <div class="row sub"><span class="dom"><b>news</b>.example.co.kr</span></div>
+      <div class="row"><span class="dom"><b>google</b>.com</span></div>
+    </div>
+    <ol class="how">
+      <li data-i18n="popHow1"></li>
+      <li data-i18n="popHow2"></li>
+      <li data-i18n="popHow3"></li>
+    </ol>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
