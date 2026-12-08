@@ -18,6 +18,15 @@ A Chrome extension that tidies tabs and popup windows for everyday office work.
 
 English and Korean UI. Everything stays in Chrome on your computer; nothing is sent anywhere.
 
+## Roadmap: Grok features (planned)
+
+Handy Kobi has no AI today. These are the next features I plan to build on the Grok API, as **opt-in** settings so the default stays fully local:
+
+- **Group tabs into tasks** – send only the titles and site names of open tabs to Grok, get back named task groups ("Budget report", "Hiring"), and sort tabs by task instead of by site.
+- **Site rules from plain language** – describe a rule ("keep only one mail popup", "show the real document title on this site") and let Grok turn it into the extension's JSON site-rule format, validated before it is saved.
+
+I'll test both with Korean and mixed Korean/English tab titles and report what works and what doesn't.
+
 ## Install from source
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
